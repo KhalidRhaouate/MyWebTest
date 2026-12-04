@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150">
+  <rect width="480" height="150" fill="#151c2c"/>
+  <!-- shelves -->
+  <rect x="30" y="30" width="130" height="8" fill="#2a3550"/>
+  <rect x="30" y="66" width="130" height="8" fill="#2a3550"/>
+  <rect x="30" y="102" width="130" height="8" fill="#2a3550"/>
+  <rect x="46" y="44" width="18" height="14" fill="#34d399"/><rect x="76" y="44" width="18" height="14" fill="#38bdf8"/>
+  <rect x="46" y="80" width="18" height="14" fill="#38bdf8"/><rect x="106" y="80" width="18" height="14" fill="#34d399"/>
+  <rect x="76" y="116" width="18" height="14" fill="#34d399"/>
+  <!-- sawtooth inventory chart -->
+  <polyline points="200,110 230,60 260,110 290,55 320,110 350,65 380,110 410,58 440,110"
+    fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="200" y1="110" x2="440" y2="110" stroke="#2a3550" stroke-width="2"/>
+  <line x1="200" y1="85" x2="440" y2="85" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="300" y="78" font-family="monospace" font-size="14" fill="#34d399">reorder point</text>
+</svg>

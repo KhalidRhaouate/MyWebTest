@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — OpenIE Hub</title>
+  <meta name="description" content="An open source implementation of an industrial engineering problem." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="OpenIE Hub logo" class="brand-logo" />
+        <span>OpenIE&nbsp;Hub</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#articles">Articles</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article-page">
+    <a href="index.html#articles" class="back-link">← All articles</a>
+    <article id="article-body">
+      <p class="empty-msg">Loading article… (open this page from an article card on the home page)</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> OpenIE Hub · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/article.js"></script>
+</body>
+</html>

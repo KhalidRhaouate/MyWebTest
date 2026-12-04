@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150">
+  <rect width="480" height="150" fill="#151c2c"/>
+  <!-- people queue -->
+  <g fill="#38bdf8">
+    <circle cx="60" cy="60" r="9"/><rect x="51" y="72" width="18" height="24" rx="6"/>
+    <circle cx="100" cy="60" r="9"/><rect x="91" y="72" width="18" height="24" rx="6"/>
+    <circle cx="140" cy="60" r="9"/><rect x="131" y="72" width="18" height="24" rx="6"/>
+    <circle cx="180" cy="60" r="9"/><rect x="171" y="72" width="18" height="24" rx="6"/>
+  </g>
+  <g fill="#34d399">
+    <circle cx="300" cy="60" r="9"/><rect x="291" y="72" width="18" height="24" rx="6"/>
+    <circle cx="340" cy="60" r="9"/><rect x="331" y="72" width="18" height="24" rx="6"/>
+    <circle cx="380" cy="60" r="9"/><rect x="371" y="72" width="18" height="24" rx="6"/>
+  </g>
+  <rect x="240" y="55" width="30" height="45" rx="6" fill="#2a3550"/>
+  <text x="233" y="48" font-family="monospace" font-size="14" fill="#9aa7bd">desk</text>
+  <text x="95" y="128" font-family="monospace" font-size="14" fill="#9aa7bd">Wq ≈ 4 min</text>
+</svg>
