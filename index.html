@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practical industrial engineering, demonstrated through open-source tools, reproducible examples and working implementations.">
+  <meta name="theme-color" content="#172433">
+  <meta property="og:title" content="Crafted Efficiency Labs">
+  <meta property="og:description" content="Engineering systems. Crafting efficiency. Open-source industrial engineering in practice.">
+  <meta property="og:type" content="website">
+  <title>Crafted Efficiency Labs — Open Industrial Engineering</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/articles.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Crafted Efficiency Labs home">
+        <img src="assets/images/brand-mark.svg" alt="" width="42" height="42">
+        <span><strong>Crafted Efficiency</strong><small>LABS</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#articles">Articles</a><a href="#domains">Engineering domains</a>
+        <a href="#approach">Our approach</a><a href="#about">About</a>
+        <a class="nav-cta" href="mailto:hello@example.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> OPEN-SOURCE INDUSTRIAL ENGINEERING</p>
+        <h1>Engineering systems.<br><span>Crafting efficiency.</span></h1>
+        <p class="hero-lead">Real industrial engineering problems. Transparent methods. Open tools. Reproducible implementations.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#articles">Explore the articles <span>↗</span></a>
+          <a class="button button-quiet" href="#approach">How we work</a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> Learn by building — not just by reading.</div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <img src="assets/images/engineering-blueprint.svg" alt="">
+      </div>
+      <div class="hero-index">CEL / 001 — SYSTEMS IN PRACTICE</div>
+    </section>
+
+    <section class="intro-section">
+      <div class="container intro-grid">
+        <p class="section-kicker">THE PURPOSE</p>
+        <div><h2>From engineering concepts<br>to working solutions.</h2>
+          <p class="intro-copy">Crafted Efficiency Labs explores how industrial engineering challenges can be modelled, analysed and solved using accessible, open-source technologies. Each article connects the engineering method to a practical implementation you can inspect, reproduce and adapt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="articles-section section-pad" id="articles">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">FIELD NOTES / KNOWLEDGE BASE</p><h2>Latest articles</h2></div>
+          <a class="text-link" href="#articles" id="clear-filters">View all articles <span>↗</span></a>
+        </div>
+        <div class="filter-row" id="filter-row" aria-label="Filter articles"></div>
+        <div class="article-grid" id="article-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No articles match this topic yet.</p>
+      </div>
+    </section>
+
+    <section class="domains-section section-pad" id="domains">
+      <div class="container">
+        <p class="section-kicker">AREAS OF APPLICATION</p>
+        <div class="section-heading"><h2>Industrial engineering,<br>across the system.</h2><p class="heading-aside">A connected view of processes, resources, data and decisions.</p></div>
+        <div class="domain-grid">
+          <article class="domain-card"><span class="domain-number">01</span><div class="domain-icon">↗</div><h3>Operations research</h3><p>Optimization, scheduling, decision models and simulation.</p><span class="domain-tools">Python · GNU Octave · OR-Tools</span></article>
+          <article class="domain-card"><span class="domain-number">02</span><div class="domain-icon">⌁</div><h3>Supply chain</h3><p>Inventory, logistics, network design and planning systems.</p><span class="domain-tools">Python · SQL · LibreOffice</span></article>
+          <article class="domain-card"><span class="domain-number">03</span><div class="domain-icon">▦</div><h3>Quality & processes</h3><p>Process analysis, quality tools, auditing and improvement.</p><span class="domain-tools">R · Python · QGIS</span></article>
+          <article class="domain-card"><span class="domain-number">04</span><div class="domain-icon">⌘</div><h3>Data & decision systems</h3><p>Engineering data pipelines, dashboards and decision support.</p><span class="domain-tools">Python · SQL · Calc</span></article>
+          <article class="domain-card"><span class="domain-number">05</span><div class="domain-icon">⚙</div><h3>Production systems</h3><p>Capacity, layout, lean methods and manufacturing systems.</p><span class="domain-tools">FreeCAD · Python · SimPy</span></article>
+          <article class="domain-card"><span class="domain-number">06</span><div class="domain-icon">⌬</div><h3>Scientific computing</h3><p>Numerical methods, engineering computation and automation.</p><span class="domain-tools">GNU Octave · Python · C++</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach-section section-pad" id="approach">
+      <div class="container approach-grid">
+        <div><p class="section-kicker">THE WORKFLOW</p><h2>Understand.<br>Model. Implement.<br><span>Validate.</span></h2></div>
+        <div class="steps">
+          <div class="step"><span>01</span><div><h3>Define the problem</h3><p>Describe the operational context, objective, constraints and assumptions.</p></div></div>
+          <div class="step"><span>02</span><div><h3>Build the model</h3><p>Translate the engineering problem into a transparent analytical model.</p></div></div>
+          <div class="step"><span>03</span><div><h3>Implement with open tools</h3><p>Develop a practical solution using accessible, inspectable technologies.</p></div></div>
+          <div class="step"><span>04</span><div><h3>Test and communicate</h3><p>Validate results, discuss limitations and publish reproducible materials.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div><p class="section-kicker">ABOUT THE LAB</p><h2>Engineering knowledge<br>should be usable.</h2></div>
+        <div><p>Crafted Efficiency Labs is an independent learning and knowledge platform focused on industrial engineering, open-source software and practical decision-support solutions.</p><p>Our objective is simple: make engineering methods easier to understand, implement and reuse — through detailed tutorials, case studies, code and downloadable resources.</p><a class="text-link" href="mailto:hello@example.com">Start a conversation ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="index.html"><img src="assets/images/brand-mark.svg" alt="" width="38" height="38"><span><strong>Crafted Efficiency</strong><small>LABS</small></span></a>
+      <p>Engineering Systems, Crafting Efficiency.</p>
+      <div class="footer-links"><a href="#articles">Articles</a><a href="#about">About</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Crafted Efficiency Labs</span><span>Built with open standards · Hosted on GitHub Pages</span></div>
+  </footer>
+</body>
+</html>
